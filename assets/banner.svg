@@ -1,0 +1,249 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <!-- Animated flow lines -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </linearGradient>
+    
+    <!-- Particle gradient -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Decision node gradient -->
+    <radialGradient id="nodeGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#6e40c9"/>
+    </radialGradient>
+    
+    <!-- Connection gradient -->
+    <linearGradient id="connGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3fb950"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Animated flowing lines (background) -->
+  <g id="flowLines">
+    <line x1="-200" y1="60" x2="1400" y2="60" stroke="url(#flowGradient)" stroke-width="2" opacity="0.4">
+      <animate attributeName="x1" values="-200;1400" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1600" dur="8s" repeatCount="indefinite"/>
+    </line>
+    <line x1="-200" y1="140" x2="1400" y2="140" stroke="url(#flowGradient)" stroke-width="1.5" opacity="0.3">
+      <animate attributeName="x1" values="-200;1400" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1600" dur="10s" repeatCount="indefinite"/>
+    </line>
+    <line x1="-200" y1="220" x2="1400" y2="220" stroke="url(#flowGradient)" stroke-width="1" opacity="0.2">
+      <animate attributeName="x1" values="-200;1400" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1600" dur="12s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Animated decision nodes network -->
+  <g id="decisionNetwork">
+    <!-- Central node -->
+    <circle cx="600" cy="150" r="8" fill="url(#nodeGradient)" opacity="0.9">
+      <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="16" fill="none" stroke="url(#nodeGradient)" stroke-width="1" opacity="0.3">
+      <animate attributeName="r" values="16;24;16" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.1;0.3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Surrounding nodes -->
+    <g id="nodeGroup1">
+      <circle cx="400" cy="80" r="5" fill="#58a6ff" opacity="0.8">
+        <animate attributeName="cy" values="80;70;80" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0.4;0.8" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="400" y1="80" x2="600" y2="150" stroke="#58a6ff" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup2">
+      <circle cx="800" cy="80" r="5" fill="#f78166" opacity="0.8">
+        <animate attributeName="cy" values="80;70;80" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+        <animate attributeName="opacity" values="0.8;0.4;0.8" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+      </circle>
+      <line x1="800" y1="80" x2="600" y2="150" stroke="#f78166" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup3">
+      <circle cx="400" cy="220" r="5" fill="#3fb950" opacity="0.8">
+        <animate attributeName="cy" values="220;230;220" dur="4s" repeatCount="indefinite" begin="1s"/>
+        <animate attributeName="opacity" values="0.8;0.4;0.8" dur="4s" repeatCount="indefinite" begin="1s"/>
+      </circle>
+      <line x1="400" y1="220" x2="600" y2="150" stroke="#3fb950" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4s" repeatCount="indefinite" begin="1s"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup4">
+      <circle cx="800" cy="220" r="5" fill="#a371f7" opacity="0.8">
+        <animate attributeName="cy" values="220;230;220" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+        <animate attributeName="opacity" values="0.8;0.4;0.8" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+      </circle>
+      <line x1="800" y1="220" x2="600" y2="150" stroke="#a371f7" stroke-width="1.5" opacity="0.4">
+        <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup5">
+      <circle cx="500" cy="50" r="4" fill="#f78166" opacity="0.6">
+        <animate attributeName="cy" values="50;45;50" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="500" y1="50" x2="400" y2="80" stroke="#f78166" stroke-width="1" opacity="0.3">
+        <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup6">
+      <circle cx="700" cy="50" r="4" fill="#58a6ff" opacity="0.6">
+        <animate attributeName="cy" values="50;45;50" dur="3s" repeatCount="indefinite" begin="0.3s"/>
+      </circle>
+      <line x1="700" y1="50" x2="800" y2="80" stroke="#58a6ff" stroke-width="1" opacity="0.3">
+        <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite" begin="0.3s"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup7">
+      <circle cx="500" cy="250" r="4" fill="#a371f7" opacity="0.6">
+        <animate attributeName="cy" values="250;255;250" dur="3s" repeatCount="indefinite" begin="0.6s"/>
+      </circle>
+      <line x1="500" y1="250" x2="400" y2="220" stroke="#a371f7" stroke-width="1" opacity="0.3">
+        <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite" begin="0.6s"/>
+      </line>
+    </g>
+    
+    <g id="nodeGroup8">
+      <circle cx="700" cy="250" r="4" fill="#3fb950" opacity="0.6">
+        <animate attributeName="cy" values="250;255;250" dur="3s" repeatCount="indefinite" begin="0.9s"/>
+      </circle>
+      <line x1="700" y1="250" x2="800" y2="220" stroke="#3fb950" stroke-width="1" opacity="0.3">
+        <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite" begin="0.9s"/>
+      </line>
+    </g>
+  </g>
+  
+  <!-- Floating particles -->
+  <g id="particles">
+    <circle cx="100" cy="100" r="2" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="100;50;100" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;120;100" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.1;0.6" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="80" r="1.5" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="80;120;80" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1080;1100" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="250" r="2.5" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="250;200;250" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="150;130;150" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="260" r="1.5" fill="url(#particleGradient)" opacity="0.4">
+      <animate attributeName="cy" values="260;220;260" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1050;1070;1050" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="30" r="1" fill="url(#particleGradient)" opacity="0.4">
+      <animate attributeName="cy" values="30;60;30" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="30" r="1.5" fill="url(#particleGradient)" opacity="0.3">
+      <animate attributeName="cy" values="30;60;30" dur="5s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.3;0.1;0.3" dur="5s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+  </g>
+  
+  <!-- Data flow pulses -->
+  <g id="dataPulses">
+    <circle cx="600" cy="150" r="5" fill="none" stroke="#58a6ff" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="5;80" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="5" fill="none" stroke="#a371f7" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="5;80" dur="2s" repeatCount="indefinite" begin="0.7s"/>
+      <animate attributeName="opacity" values="0.6;0" dur="2s" repeatCount="indefinite" begin="0.7s"/>
+    </circle>
+    <circle cx="600" cy="150" r="5" fill="none" stroke="#3fb950" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="5;80" dur="2s" repeatCount="indefinite" begin="1.4s"/>
+      <animate attributeName="opacity" values="0.6;0" dur="2s" repeatCount="indefinite" begin="1.4s"/>
+    </circle>
+  </g>
+  
+  <!-- Title (foreground - always visible) -->
+  <text x="600" y="130" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+    Awesome Real-Time Decisioning &amp; Recommendations
+  </text>
+  
+  <!-- Subtitle (foreground - always visible) -->
+  <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    Curated SaaS Platforms &amp; Open-Source Projects for Next-Best-Action, Personalization &amp; Real-Time Recommendations
+  </text>
+  
+  <!-- Bottom accent line -->
+  <line x1="400" y1="210" x2="800" y2="210" stroke="url(#titleGradient)" stroke-width="2" opacity="0.5">
+    <animate attributeName="x1" values="400;350;400" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="800;850;800" dur="3s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Tech tags (foreground) -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500">
+    <g opacity="0.7">
+      <rect x="520" y="220" width="55" height="22" rx="11" fill="#58a6ff" opacity="0.2"/>
+      <text x="547.5" y="235" text-anchor="middle" fill="#58a6ff">Real-Time</text>
+    </g>
+    <g opacity="0.7">
+      <rect x="585" y="220" width="60" height="22" rx="11" fill="#a371f7" opacity="0.2"/>
+      <text x="615" y="235" text-anchor="middle" fill="#a371f7">Decisioning</text>
+    </g>
+    <g opacity="0.7">
+      <rect x="655" y="220" width="60" height="22" rx="11" fill="#3fb950" opacity="0.2"/>
+      <text x="685" y="235" text-anchor="middle" fill="#3fb950">RecSys</text>
+    </g>
+    <g opacity="0.7">
+      <rect x="725" y="220" width="65" height="22" rx="11" fill="#f78166" opacity="0.2"/>
+      <text x="757.5" y="235" text-anchor="middle" fill="#f78166">Personalize</text>
+    </g>
+  </g>
+</svg>
