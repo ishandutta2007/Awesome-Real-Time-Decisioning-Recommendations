@@ -49,9 +49,9 @@ The **Real-Time Decisioning & Recommendations** market is estimated at **$8.2B (
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|---------|-------------|---------|----------|
 | **[FAISS](https://github.com/facebookresearch/faiss)** | [![FAISS Stars](https://img.shields.io/github/stars/facebookresearch/faiss?style=social&label=Stars&color=white)](https://github.com/facebookresearch/faiss/stargazers) | Facebook's library for efficient similarity search and clustering of dense vectors. GPU-accelerated, billions of vectors. | MIT | Large-scale vector similarity search, ANN indexes |
 | **[Microsoft Recommenders](https://github.com/recommenders-team/recommenders)** | [![Recommenders Stars](https://img.shields.io/github/stars/recommenders-team/recommenders?style=social&label=Stars&color=white)](https://github.com/recommenders-team/recommenders/stargazers) | Best practices & examples for building recommendation systems (collaborative filtering, content-based, deep learning). | MIT | Learning recsys patterns, benchmarking, production templates |
@@ -68,7 +68,7 @@ The **Real-Time Decisioning & Recommendations** market is estimated at **$8.2B (
 
 ### 🧪 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[LightFM](https://github.com/lyst/lightfm)** | [![LightFM Stars](https://img.shields.io/github/stars/lyst/lightfm?style=social&label=Stars&color=white)](https://github.com/lyst/lightfm/stargazers) | Hybrid recommender (collaborative + content) with BPR/WARP loss. Multi-threaded, implicit/explicit feedback. |
 | **[RecoLZ](https://github.com/RecoLZ/recolz)** | [![RecoLZ Stars](https://img.shields.io/github/stars/RecoLZ/recolz?style=social&label=Stars&color=white)](https://github.com/RecoLZ/recolz/stargazers) | Rust-based recommender library: ALS, SLIM, ItemKNN, UserKNN. High performance, Python bindings. |
@@ -98,7 +98,7 @@ The **Real-Time Decisioning & Recommendations** market is estimated at **$8.2B (
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, category, pricing, free tier, valuation (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, category, pricing, free tier, valuation (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ---
